@@ -1,0 +1,5 @@
+Hurghada's major industry is foreign and domestic tourism, owing to its landscape, year-round hot and dry climate and long beaches. Its waters are clear and calm for most of the year and have become popular for water-sports, particularly scuba diving and snorkelling.
+
+There are diving sites around Abu Ramada Island, [Fanadir](https://en.wikipedia.org/wiki/Fanadir), [Giftun Kebir](https://en.wikipedia.org/wiki/Giftun_Islands), and [Giftun Soraya](https://en.wikipedia.org/wiki/Giftun_Islands). Tourists also visit shipwrecks such as the El Mina or the Rosalie Moller. The beach at Hurghada is busy and public, and beyond the town the coast road passes through holiday villages set in the desert.[[6]](https://en.wikipedia.org/wiki/Hurghada#cite_note-6)[[7]](https://en.wikipedia.org/wiki/Hurghada#cite_note-7)[[8]](https://en.wikipedia.org/wiki/Hurghada#cite_note-8)[[9]](https://en.wikipedia.org/wiki/Hurghada#cite_note-9)
+
+In a [2016 attack](https://en.wikipedia.org/wiki/2016_Hurghada_attack) and again in a [2017 attack](https://en.wikipedia.org/wiki/2017_Hurghada_attack) foreign tourists at Hurghada's beach resorts were targeted by terrorists
